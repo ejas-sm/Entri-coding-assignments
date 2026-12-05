@@ -9,7 +9,7 @@ return reg;
 int main()
 {
  unsigned char reg, result;
-printf("Enter register value: ");
+printf("enter register value: ");
 scanf("%hhu", &reg);
 result = changbits(reg);
 printf("modified register value:%u", result);
